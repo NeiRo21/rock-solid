@@ -1,4 +1,7 @@
-# Obsidian Sample Plugin
+# Rock Solid
+
+[![CI](https://github.com/NeiRo21/rock-solid/actions/workflows/ci.yml/badge.svg)](https://github.com/NeiRo21/rock-solid/actions/workflows/ci.yml)
+[![CodeQL Advanced](https://github.com/NeiRo21/rock-solid/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/NeiRo21/rock-solid/actions/workflows/codeql.yml)
 
 This is a sample plugin for Obsidian (https://obsidian.md).
 
